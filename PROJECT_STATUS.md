@@ -1,7 +1,7 @@
 # Project Status
 
 ## Completed
-- Project structure, root documentation, git repository (no commit yet)
+- Project structure, root documentation, git repository pushed to GitHub
 - Project configuration `odoo.conf` and `scripts/odoo.sh`
 - Database `ecommerce_learning` with demo data
 - `ecommerce_core` installed, 3 tests pass, `/web/login` returns HTTP 200
@@ -12,7 +12,6 @@
 ## Pending
 - Visual check of the E-commerce menu after logging in
 - Phases 1 to 7 in [LEARNING_ROADMAP.md](LEARNING_ROADMAP.md)
-- First commit and GitHub remote
 
 ## Known issues
 - A new database uses the default `admin` / `admin` login.

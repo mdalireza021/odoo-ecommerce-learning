@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_ecommerce_root"
+              name="E-commerce"
+              sequence="30"
+              groups="group_ecommerce_user"/>
+
+    <!-- Reuses the product list shipped by the "product" module. -->
+    <menuitem id="menu_ecommerce_products"
+              name="Products"
+              parent="menu_ecommerce_root"
+              action="product.product_template_action"
+              sequence="10"/>
+</odoo>

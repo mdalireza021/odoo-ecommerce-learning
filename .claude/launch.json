@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {"name": "odoo-ecommerce", "runtimeExecutable": "./scripts/odoo.sh", "runtimeArgs": [], "port": 8070}
+  ]
+}

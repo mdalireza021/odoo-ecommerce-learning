@@ -1,0 +1,12 @@
+; Copy to odoo.conf and replace /ABSOLUTE/PATH values. odoo.conf is not committed.
+[options]
+db_host = localhost
+db_port = 5432
+db_user = odoo
+db_name = ecommerce_learning
+dbfilter = ^ecommerce_learning$
+list_db = False
+http_interface = 127.0.0.1
+http_port = 8070
+addons_path = /ABSOLUTE/PATH/odoo/odoo/addons,/ABSOLUTE/PATH/odoo/addons,/ABSOLUTE/PATH/odoo19-ecommerce-learning/addons
+data_dir = /ABSOLUTE/PATH/odoo19-ecommerce-learning/data
